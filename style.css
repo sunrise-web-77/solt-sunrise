@@ -1,1 +1,121 @@
-/* Add styles here */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+:root {
+  --background-color: #f0f4f8;
+  --primary-color: #4a90e2;
+  --primary-hover-color: #357ABD;
+  --text-color: #333;
+  --display-bg-color: #ffffff;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --error-color: #e24a4a;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background-color: var(--display-bg-color);
+  padding: 2rem 3rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px var(--shadow-color);
+  transition: transform 0.3s ease;
+  width: 90%;
+  max-width: 400px;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+h1 {
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+}
+
+.range-inputs {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.input-group label {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    color: #666;
+}
+
+.input-group input {
+    font-family: 'Poppins', sans-serif;
+    width: 80px;
+    padding: 0.5rem;
+    border: 2px solid var(--background-color);
+    border-radius: 8px;
+    text-align: center;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.number-display {
+  font-size: 4rem;
+  font-weight: 600;
+  margin: 1rem 0;
+  padding: 1rem 2rem;
+  background-color: var(--background-color);
+  border-radius: 10px;
+  min-width: 120px;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+#generate-btn {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: var(--primary-color);
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 15px rgba(74, 144, 226, 0.4);
+  margin-top: 1rem;
+}
+
+#generate-btn:hover {
+  background-color: var(--primary-hover-color);
+  transform: translateY(-2px);
+}
+
+#generate-btn:active {
+    transform: translateY(0);
+}
+
+.error {
+    color: var(--error-color);
+    height: 20px;
+    margin-top: 1rem;
+    font-weight: 600;
+}
